@@ -190,4 +190,8 @@
   "Body" : "2026-11-13",
   "ID" : "_2026x_1_26f0132_1794594477950_413662_23",
   "Documentation" : "<html>\n  <head>\n\t\t<style>\n\t\t\tp {padding:0px; margin:0px;}\n\t\t</style>\n\t</head>\n  <body>\nset P4_PITI &#160;and P4_PCXI to released (<a href=\"https://github.com/GfSE/SAF-Specification/issues/74\">#74</a>, <a href=\"https://github.com/GfSE/SAF-Specification/issues/150\">#150</a>)</body>\n</html>"
+}, {
+  "Body" : "2026-11-28",
+  "ID" : "_2026x_1_26f0132_1795822389963_235052_30",
+  "Documentation" : "<html>\n  <head>\n\t\t<style>\n\t\t\tp {padding:0px; margin:0px;}\n\t\t</style>\n\t</head>\n  <body>\n    <ul>\n      <li>\ncorrect presentation documentation of C3_SSTA, was mentioning a &#160;BDD (<a href=\"https://github.com/GfSE/SAF-Specification/issues/170\">#170</a>)\n\n      </li>\n      <li>\nterminology clarifications adressing <a href=\"https://github.com/GfSE/SAF-Specification/issues/165\">#165</a> and <a href=\"https://github.com/GfSE/SAF-Specification/issues/167\">#167</a>)\n\n      </li>\n      <li>\nupdate developer documentation to reflect dropped stereotypes.csv file in favor of stereotypes.json (<a href=\"https://github.com/GfSE/SAF-Specification/issues/169\">#169</a>)\n\n      </li>\n    </ul>\n</body>\n</html>"
 } ]
