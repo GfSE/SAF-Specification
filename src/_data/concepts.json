@@ -57,6 +57,12 @@
   } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
+    "ID" : "_19_0_2_26f0132_1558075086129_173532_44926",
+    "Name" : "Conceptual System Context"
+  }, {
+    "ID" : "_19_0_2_26f0132_1558075325978_897109_45289",
+    "Name" : "Physical System Context"
+  }, {
     "ID" : "_2024x_26f0132_1717939096214_472223_14410",
     "Name" : "Loss Context"
   }, {
@@ -242,11 +248,14 @@
   "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
-  "Documentation" : "Represents an abstract element in the given System Context on Conceptual Level, outside the SOI scope, interacting with the SOI.",
+  "Documentation" : "Specification of an element outside the SOI boundary that interacts with the SOI in a defined System Context. Whether a real-world system belongs to the SOI or to its context depends on the boundary set in the context definition; the same system can be part of one SOI and a context element of another. Specification for a Physical Context Element.",
   "AssociationEnds" : [ ],
   "Name" : "Conceptual Context Element",
   "ID" : "_19_0_2_26f0132_1558075029411_79067_44836",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_19_0_2_26f0132_1562316546243_649906_43676",
+    "Name" : "System Context Element"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
     "ID" : "_19_0_2_26f0132_1558075062569_130489_44874",
@@ -291,7 +300,10 @@
   "AssociationEnds" : [ ],
   "Name" : "Conceptual System Context",
   "ID" : "_19_0_2_26f0132_1558075086129_173532_44926",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_19_0_2_164f041e_1564089980498_97451_52116",
+    "Name" : "System Context"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ ]
 }, {
@@ -302,7 +314,7 @@
     "ID" : "_19_0_2_26f0132_1562303526536_79296_92554",
     "Name" : "Physical Context Exchange Viewpoint"
   } ],
-  "Documentation" : "The Physical Environment in the Physical Domain, outside the SOI scope, interacting with the SOI. E.g. air, dirt, sun, road.",
+  "Documentation" : "Realization of a Conceptual Environment: the surroundings exchanging energy, matter or information with the realized SOI across its boundary in a defined Physical System Context. E.g., air, dirt, sun, road.",
   "AssociationEnds" : [ ],
   "Name" : "Physical Environment",
   "ID" : "_19_0_2_26f0132_1558075136166_927385_45031",
@@ -330,7 +342,10 @@
   "AssociationEnds" : [ ],
   "Name" : "Physical System Context",
   "ID" : "_19_0_2_26f0132_1558075325978_897109_45289",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_19_0_2_164f041e_1564089980498_97451_52116",
+    "Name" : "System Context"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ ]
 }, {
@@ -347,11 +362,14 @@
   "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
-  "Documentation" : "Abstract element of a System Context on Physical Level, outside the SOI scope, interacting with the SOI.",
+  "Documentation" : "Realization of a Conceptual Context Element: an element outside the SOI boundary interacting with the realized SOI across that boundary in a defined Physical System Context. Described from the realization perspective; not restricted to material entities.",
   "AssociationEnds" : [ ],
   "Name" : "Physical Context Element",
   "ID" : "_19_0_2_26f0132_1558075355803_462669_45365",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_19_0_2_26f0132_1562316546243_649906_43676",
+    "Name" : "System Context Element"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
     "ID" : "_19_0_2_26f0132_1558075136166_927385_45031",
@@ -371,7 +389,7 @@
     "ID" : "_19_0_2_26f0132_1562303526536_79296_92554",
     "Name" : "Physical Context Exchange Viewpoint"
   } ],
-  "Documentation" : "The Physical External System in the Physical Domain, outside the SOI scope, interacting with the SOI. E.g. power grid, mobile network, fresh water system (in a house).",
+  "Documentation" : "Realization of a Conceptual External System: any system outside the SOI boundary that interacts with the SOI physically (shares energy, matter or information interfaces), described from the realization perspective. E.g., power grid, mobile network, fresh water system (in a house).",
   "AssociationEnds" : [ ],
   "Name" : "Physical External System",
   "ID" : "_19_0_2_26f0132_1558075409978_427311_45484",
@@ -669,7 +687,10 @@
   "AssociationEnds" : [ ],
   "Name" : "General Physical Role",
   "ID" : "_19_0_2_26f0132_1562303524161_107047_91004",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_2021x_2_8710274_1698666887495_166513_34664",
+    "Name" : "System Role"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
     "ID" : "_19_0_2_26f0132_1562303524176_174876_91086",
@@ -1480,7 +1501,10 @@
   "AssociationEnds" : [ ],
   "Name" : "Conceptual System",
   "ID" : "_19_0_2_26f0132_1562303524176_845719_91080",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_2021x_2_8710274_1698665374453_611572_34394",
+    "Name" : "System"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ ]
 }, {
@@ -1550,11 +1574,14 @@
     "ID" : "_19_0_1_26f0132_1547202202696_824153_42420",
     "Name" : "Physical Context Definition Viewpoint"
   } ],
-  "Documentation" : "Abstract element representing physical structure items keeping properties and relations applicable to all physical items.",
+  "Documentation" : "Realization and implementation of a Conceptual System within the deliverable solution. A Physical System may consist of hardware, software, human\n> operation, or any combination; \"Physical\" marks the realization perspective, not materiality. Specializations identify the nature of a Physical System (Hardware Element, Software Element, Physical Element).\n",
   "AssociationEnds" : [ ],
   "Name" : "Physical System",
   "ID" : "_19_0_2_26f0132_1562303524176_941558_91077",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_2021x_2_8710274_1698665374453_611572_34394",
+    "Name" : "System"
+  } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
     "ID" : "_19_0_2_26f0132_1558075337119_355128_45325",
@@ -1648,7 +1675,10 @@
   } ],
   "Name" : "Conceptual Internal Role",
   "ID" : "_19_0_2_26f0132_1562303524176_981340_91082",
-  "InheritsFrom" : [ ],
+  "InheritsFrom" : [ {
+    "ID" : "_2021x_2_8710274_1698666887495_166513_34664",
+    "Name" : "System Role"
+  } ],
   "ClassType" : "AssociationClass",
   "IsGeneralFor" : [ ]
 }, {
@@ -1699,7 +1729,7 @@
     "ID" : "_19_0_4_6d8019d_1618589543897_213858_307",
     "Name" : "System Context Definition Viewpoint"
   } ],
-  "Documentation" : "A Conceptual Environment in the Conceptual Domain, outside the SOI scope, interacting with the SOI. E.g., air, dirt, sun, road.",
+  "Documentation" : "Specification of the natural or built surroundings with which the SOI exchanges energy, matter or information across its boundary in a defined System Context. E.g., air, dirt, sun, road. Concept for a Physical Environment (concepting).",
   "AssociationEnds" : [ ],
   "Name" : "Conceptual Environment",
   "ID" : "_19_0_2_26f0132_1562303989622_501728_139950",
@@ -1711,7 +1741,7 @@
   "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
-  "Documentation" : "Specifies the fact that a logical Environment Entity is a concept for a Physical Environment Entity.",
+  "Documentation" : "Specifies that a Conceptual element is the specification for its Physical realization.",
   "AssociationEnds" : [ {
     "ID" : "_19_0_2_26f0132_1558075136166_927385_45031",
     "Name" : "Physical Environment",
@@ -1721,14 +1751,14 @@
     "Name" : "Conceptual Environment",
     "Multiplicity" : "1..*"
   } ],
-  "Name" : "concepting",
+  "Name" : "specifying",
   "ID" : "_19_0_2_26f0132_1562304212535_601553_139979",
   "InheritsFrom" : [ ],
   "ClassType" : "Association",
   "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
-  "Documentation" : "Specifies that the Logical System is a concept for a Physical System.",
+  "Documentation" : "Specifies that a Conceptual element is the specification for its Physical realization.",
   "AssociationEnds" : [ {
     "ID" : "_19_0_2_26f0132_1558075409978_427311_45484",
     "Name" : "Physical External System",
@@ -1738,7 +1768,7 @@
     "Name" : "Conceptual External System",
     "Multiplicity" : "1..*"
   } ],
-  "Name" : "concepting",
+  "Name" : "specifying",
   "ID" : "_19_0_2_26f0132_1562304232883_201583_139995",
   "InheritsFrom" : [ ],
   "ClassType" : "Association",
@@ -1808,6 +1838,12 @@
   } ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
+    "ID" : "_19_0_2_26f0132_1558075029411_79067_44836",
+    "Name" : "Conceptual Context Element"
+  }, {
+    "ID" : "_19_0_2_26f0132_1558075355803_462669_45365",
+    "Name" : "Physical Context Element"
+  }, {
     "ID" : "_2024x_26f0132_1717939040387_573280_14366",
     "Name" : "Adversary"
   } ]
@@ -2000,10 +2036,7 @@
   "AssociationEnds" : [ ],
   "Name" : "General Context Element",
   "ID" : "_19_0_2_26f0132_1572502319806_138665_54158",
-  "InheritsFrom" : [ {
-    "ID" : "_2021x_2_8710274_1698665374453_611572_34394",
-    "Name" : "System"
-  } ],
+  "InheritsFrom" : [ ],
   "ClassType" : "Class",
   "IsGeneralFor" : [ {
     "ID" : "_19_0_2_26f0132_1562316412621_925297_43615",
@@ -2407,7 +2440,7 @@
     "ID" : "_19_0_4_6d8019d_1618589543897_213858_307",
     "Name" : "System Context Definition Viewpoint"
   } ],
-  "Documentation" : "The Conceptual User is the representation for a human in the Conceptual Domain, outside the SOI scope, interacting with the SOI.",
+  "Documentation" : "Specification of a human interacting with the SOI across its boundary in a defined System Context. Concept for a Physical User (concepting). \"User\" denotes the role in the interaction with the system, not a role in an organization.",
   "AssociationEnds" : [ ],
   "Name" : "Conceptual User",
   "ID" : "_19_0_2_8710274_1558534130432_293473_45375",
@@ -2419,7 +2452,7 @@
   "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
-  "Documentation" : "Specifies that the Logical user is a concept for a Physical User.",
+  "Documentation" : "Specifies that a Conceptual element is the specification for its Physical realization.",
   "AssociationEnds" : [ {
     "ID" : "_19_0_2_ebf0350_1555174193029_536383_44542",
     "Name" : "Physical User",
@@ -2429,7 +2462,7 @@
     "Name" : "Conceptual User",
     "Multiplicity" : "1..*"
   } ],
-  "Name" : "concepting",
+  "Name" : "specifying",
   "ID" : "_19_0_2_8710274_1558534173240_845746_45405",
   "InheritsFrom" : [ ],
   "ClassType" : "Association",
@@ -2630,7 +2663,7 @@
     "ID" : "_19_0_2_26f0132_1562303526536_79296_92554",
     "Name" : "Physical Context Exchange Viewpoint"
   } ],
-  "Documentation" : "The Physical User is the representation for a human in the physical domain, outside the SOI scope, interacting with the SOI.",
+  "Documentation" : "Realization of a Conceptual User: a human operator who interacts with the realized SOI across its boundary in a defined Physical System Context.\n A human is modeled here as a context element, not as part of the product.",
   "AssociationEnds" : [ ],
   "Name" : "Physical User",
   "ID" : "_19_0_2_ebf0350_1555174193029_536383_44542",
@@ -4720,7 +4753,7 @@
   "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
-  "Documentation" : "An abstract element representing a System.",
+  "Documentation" : "An element that denotes a System: a set of interacting elements organized to achieve an outcome that the elements alone cannot achieve. System is the general concept; its specializations distinguish the specification (Conceptual System) and the realization (Physical System) perspective.",
   "AssociationEnds" : [ ],
   "Name" : "System",
   "ID" : "_2021x_2_8710274_1698665374453_611572_34394",
@@ -4730,8 +4763,11 @@
     "ID" : "_19_0_1_26f0132_1554446894573_10154_45796",
     "Name" : "System Of Interest"
   }, {
-    "ID" : "_19_0_2_26f0132_1572502319806_138665_54158",
-    "Name" : "General Context Element"
+    "ID" : "_19_0_2_26f0132_1562303524176_845719_91080",
+    "Name" : "Conceptual System"
+  }, {
+    "ID" : "_19_0_2_26f0132_1562303524176_941558_91077",
+    "Name" : "Physical System"
   } ]
 }, {
   "InViewpoint" : [ ],
@@ -4750,6 +4786,12 @@
   "InheritsFrom" : [ ],
   "ClassType" : "AssociationClass",
   "IsGeneralFor" : [ {
+    "ID" : "_19_0_2_26f0132_1562303524161_107047_91004",
+    "Name" : "General Physical Role"
+  }, {
+    "ID" : "_19_0_2_26f0132_1562303524176_981340_91082",
+    "Name" : "Conceptual Internal Role"
+  }, {
     "ID" : "_19_0_2_26f0132_1572502545313_424887_54186",
     "Name" : "General Context Element Role"
   } ]
@@ -6751,6 +6793,23 @@
     "ID" : "_2024x_4c5019a_1726430943101_262310_996",
     "Name" : "Risk"
   } ]
+}, {
+  "InViewpoint" : [ ],
+  "Documentation" : "specifies that a system can be a General Context Element",
+  "AssociationEnds" : [ {
+    "ID" : "_19_0_2_26f0132_1572502319806_138665_54158",
+    "Name" : "General Context Element",
+    "Multiplicity" : "1"
+  }, {
+    "ID" : "_2021x_2_8710274_1698665374453_611572_34394",
+    "Name" : "System",
+    "Multiplicity" : "1"
+  } ],
+  "Name" : "can be",
+  "ID" : "_2026x_1_26f0132_1795368055952_75691_14",
+  "InheritsFrom" : [ ],
+  "ClassType" : "Association",
+  "IsGeneralFor" : [ ]
 }, {
   "InViewpoint" : [ ],
   "Documentation" : "General role of a Physical System Context.",

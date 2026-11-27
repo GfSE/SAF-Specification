@@ -397,7 +397,7 @@
 }, {
   "Name" : "SAF_ConceptualEnvironment",
   "ID" : "_19_0_2_26f0132_1562313107961_803548_148677",
-  "Documentation" : "<html>A Conceptual Environment in the Conceptual Domain, outside the SOI scope, interacting with the SOI. E.g., air, dirt, sun, road.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_26f0132_1562303989622_501728_139950'>Conceptual Environment</A></html>",
+  "Documentation" : "<html>Specification of the natural or built surroundings with which the SOI exchanges energy, matter or information across its boundary in a defined System Context. E.g., air, dirt, sun, road. Concept for a Physical Environment (concepting).<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_26f0132_1562303989622_501728_139950'>Conceptual Environment</A></html>",
   "MetaClass" : [ "Class" ],
   "General" : [ "Block", "SAF_AbstractItem" ]
 }, {
@@ -439,7 +439,7 @@
 }, {
   "Name" : "SAF_ConceptualUser",
   "ID" : "_19_0_2_26f0132_1558076117783_295122_47010",
-  "Documentation" : "<html>The Conceptual User is the representation for a human in the Conceptual Domain, outside the SOI scope, interacting with the SOI.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_8710274_1558534130432_293473_45375'>Conceptual User</A></html>",
+  "Documentation" : "<html>Specification of a human interacting with the SOI across its boundary in a defined System Context. Concept for a Physical User (concepting). \"User\" denotes the role in the interaction with the system, not a role in an organization.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_8710274_1558534130432_293473_45375'>Conceptual User</A></html>",
   "MetaClass" : [ "Class" ],
   "General" : [ "Block", "SAF_AbstractItem" ]
 }, {
@@ -997,7 +997,7 @@
 }, {
   "Name" : "SAF_PhysicalEnvironment",
   "ID" : "_19_0_2_26f0132_1558076176279_434857_47106",
-  "Documentation" : "<html>The Physical Environment in the Physical Domain, outside the SOI scope, interacting with the SOI. E.g. air, dirt, sun, road.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_26f0132_1558075136166_927385_45031'>Physical Environment</A></html>",
+  "Documentation" : "<html>Realization of a Conceptual Environment: the surroundings exchanging energy, matter or information with the realized SOI across its boundary in a defined Physical System Context. E.g., air, dirt, sun, road.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_26f0132_1558075136166_927385_45031'>Physical Environment</A></html>",
   "MetaClass" : [ "Class" ],
   "General" : [ "Block", "SAF_AbstractItem" ]
 }, {
@@ -1069,7 +1069,7 @@
 }, {
   "Name" : "SAF_PhysicalUser",
   "ID" : "_19_0_1_26f0132_1547202486398_568937_42535",
-  "Documentation" : "<html>The Physical User is the representation for a human in the physical domain, outside the SOI scope, interacting with the SOI.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_ebf0350_1555174193029_536383_44542'>Physical User</A></html>",
+  "Documentation" : "<html>Realization of a Conceptual User: a human operator who interacts with the realized SOI across its boundary in a defined Physical System Context.\n A human is modeled here as a context element, not as part of the product.<BR><BR>Implementation of SAF Concept <A HREF='https://saf.gfse.org/devdoc/concepts.html#_19_0_2_ebf0350_1555174193029_536383_44542'>Physical User</A></html>",
   "MetaClass" : [ "Class" ],
   "General" : [ "Block", "SAF_AbstractItem" ]
 }, {
